@@ -1,0 +1,1 @@
+This is file by local to access s3 bucket
